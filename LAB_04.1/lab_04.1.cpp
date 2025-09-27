@@ -1,3 +1,9 @@
+// Lab_04_1.cpp
+// < Кулик Дмитро >
+// Лабораторна робота № 4.1
+// Цикли.
+// Варіант 13
+
 #include <iostream>
 #include <cmath>
 
@@ -8,7 +14,7 @@ int main() {
 
 	// While
 	{
-		double result = 1.0;
+		double result = 0.0;
 
 		int k = N;
 		while (k <= 25) {
@@ -21,7 +27,7 @@ int main() {
 
 	//Do-While
 	{
-		double result = 1.0;
+		double result = 0.0;
 		int k = N;
 		do {
 			result *= sqrt(1.0 + (double(N) / k));
@@ -33,7 +39,7 @@ int main() {
 
 	//For - increment
 	{
-		double result = 1.0;
+		double result = 0.0;
 		for (int k = N; k <= 25; k++) {
 			result *= sqrt(1.0 + (double(N) / k));
 		}
@@ -42,7 +48,7 @@ int main() {
 
 	//For - decrement
 	{
-		double result = 1.0;
+		double result = 0.0;
 		for (int k = 25; k >= N; k--) {
 			result *= sqrt(1.0 + (double(N) / k));
 		}
